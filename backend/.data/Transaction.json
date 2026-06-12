@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "lzzyisihymq8d37uy",
+    "createdAt": "2026-06-10T17:47:45.418Z",
+    "updatedAt": "2026-06-10T17:47:45.419Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "title": "Monthly Base Salary",
+    "amount": 5000,
+    "type": "income",
+    "category": "Salary",
+    "date": "2026-06-01"
+  },
+  {
+    "_id": "lsxld6y6wmq8d384s",
+    "createdAt": "2026-06-10T17:47:45.772Z",
+    "updatedAt": "2026-06-10T17:47:45.772Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "title": "Apartment Rental Payment",
+    "amount": 1450,
+    "type": "expense",
+    "category": "Housing",
+    "date": "2026-06-02"
+  },
+  {
+    "_id": "i6id7yeqxmq8d38c4",
+    "createdAt": "2026-06-10T17:47:46.036Z",
+    "updatedAt": "2026-06-10T17:47:46.036Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "title": "Weekly Grocery Haul",
+    "amount": 140,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-06-04"
+  },
+  {
+    "_id": "o064bitkkmq8d38i3",
+    "createdAt": "2026-06-10T17:47:46.251Z",
+    "updatedAt": "2026-06-10T17:47:46.251Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "title": "Electricity & Utility Bills",
+    "amount": 115,
+    "type": "expense",
+    "category": "Utilities",
+    "date": "2026-06-06"
+  },
+  {
+    "_id": "bnuiliugimq8d38nd",
+    "createdAt": "2026-06-10T17:47:46.441Z",
+    "updatedAt": "2026-06-10T17:47:46.441Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "title": "Weekend Dining Out",
+    "amount": 85,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-06-07"
+  },
+  {
+    "_id": "k754nwa5bmq9e44go",
+    "createdAt": "2026-06-11T11:04:13.464Z",
+    "updatedAt": "2026-06-11T11:04:13.464Z",
+    "userId": "fu56pcflimq9e44ev",
+    "title": "Monthly Base Salary",
+    "amount": 5000,
+    "type": "income",
+    "category": "Salary",
+    "date": "2026-06-01"
+  },
+  {
+    "_id": "yoj4i9st2mq9e44hb",
+    "createdAt": "2026-06-11T11:04:13.487Z",
+    "updatedAt": "2026-06-11T11:04:13.487Z",
+    "userId": "fu56pcflimq9e44ev",
+    "title": "Apartment Rental Payment",
+    "amount": 1450,
+    "type": "expense",
+    "category": "Housing",
+    "date": "2026-06-02"
+  },
+  {
+    "_id": "txp61etk0mq9e44hs",
+    "createdAt": "2026-06-11T11:04:13.504Z",
+    "updatedAt": "2026-06-11T11:04:13.504Z",
+    "userId": "fu56pcflimq9e44ev",
+    "title": "Weekly Grocery Haul",
+    "amount": 140,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-06-04"
+  },
+  {
+    "_id": "kunlzwka3mq9e44i6",
+    "createdAt": "2026-06-11T11:04:13.518Z",
+    "updatedAt": "2026-06-11T11:04:13.518Z",
+    "userId": "fu56pcflimq9e44ev",
+    "title": "Electricity & Utility Bills",
+    "amount": 115,
+    "type": "expense",
+    "category": "Utilities",
+    "date": "2026-06-06"
+  },
+  {
+    "_id": "poehf13eamq9e44in",
+    "createdAt": "2026-06-11T11:04:13.535Z",
+    "updatedAt": "2026-06-11T11:04:13.535Z",
+    "userId": "fu56pcflimq9e44ev",
+    "title": "Weekend Dining Out",
+    "amount": 85,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-06-07"
+  }
+]

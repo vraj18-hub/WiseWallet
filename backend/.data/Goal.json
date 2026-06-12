@@ -1,0 +1,68 @@
+[
+  {
+    "_id": "jcab9ittwmq8d37fc",
+    "createdAt": "2026-06-10T17:47:44.856Z",
+    "updatedAt": "2026-06-10T17:47:44.856Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "Emergency Fund Safety",
+    "targetAmount": 4500,
+    "currentAmount": 4500,
+    "deadline": "2026-12-31",
+    "category": "Emergency Fund"
+  },
+  {
+    "_id": "okf91h3r0mq8d37hd",
+    "createdAt": "2026-06-10T17:47:44.929Z",
+    "updatedAt": "2026-06-10T17:47:44.929Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "Tesla Deposit",
+    "targetAmount": 10000,
+    "currentAmount": 2500,
+    "deadline": "2027-06-30",
+    "category": "Investment"
+  },
+  {
+    "_id": "s0cqwxoucmq8d37jo",
+    "createdAt": "2026-06-10T17:47:45.012Z",
+    "updatedAt": "2026-06-10T17:47:45.012Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "Tokyo Travel Fund",
+    "targetAmount": 5000,
+    "currentAmount": 1500,
+    "deadline": "2026-11-15",
+    "category": "Vacation"
+  },
+  {
+    "_id": "8vtkmddjkmq9e44ey",
+    "createdAt": "2026-06-11T11:04:13.402Z",
+    "updatedAt": "2026-06-11T11:04:13.402Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "Emergency Fund Safety",
+    "targetAmount": 4500,
+    "currentAmount": 4500,
+    "deadline": "2026-12-31",
+    "category": "Emergency Fund"
+  },
+  {
+    "_id": "qzcdtub6vmq9e44fe",
+    "createdAt": "2026-06-11T11:04:13.418Z",
+    "updatedAt": "2026-06-11T11:04:13.418Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "Tesla Deposit",
+    "targetAmount": 10000,
+    "currentAmount": 2500,
+    "deadline": "2027-06-30",
+    "category": "Investment"
+  },
+  {
+    "_id": "px0enive4mq9e44fr",
+    "createdAt": "2026-06-11T11:04:13.431Z",
+    "updatedAt": "2026-06-11T11:04:13.431Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "Tokyo Travel Fund",
+    "targetAmount": 5000,
+    "currentAmount": 1500,
+    "deadline": "2026-11-15",
+    "category": "Vacation"
+  }
+]

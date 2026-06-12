@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "e1l0w3q0pmq8d37dx",
+    "createdAt": "2026-06-10T17:47:44.805Z",
+    "updatedAt": "2026-06-10T17:47:44.805Z",
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "password": "$2a$10$N459e69btB.b.9ApNMSdPuFllUBwUqgqLo8glniy4czzH./Qrl0zi",
+    "monthlySalary": 5000,
+    "savingsBalance": 12500,
+    "hourlyRate": 32,
+    "emergencyFundMonths": 3
+  },
+  {
+    "_id": "fu56pcflimq9e44ev",
+    "createdAt": "2026-06-11T11:04:13.399Z",
+    "updatedAt": "2026-06-11T11:07:26.806Z",
+    "name": "Vraj Khatri",
+    "email": "khatrivraj18@gmail.com",
+    "password": "$2a$10$LFPif.aLs7jzOjfhIl7Ae.jiMPyOkUOULmXo3IJRxMAQPzPwqeEOC",
+    "monthlySalary": 50000,
+    "savingsBalance": 125000,
+    "hourlyRate": 320,
+    "emergencyFundMonths": 3
+  }
+]

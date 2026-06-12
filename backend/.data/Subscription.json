@@ -1,0 +1,68 @@
+[
+  {
+    "_id": "35w5dp9b5mq8d37l1",
+    "createdAt": "2026-06-10T17:47:45.061Z",
+    "updatedAt": "2026-06-10T17:47:45.061Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "Netflix Premium",
+    "cost": 15.99,
+    "billingCycle": "monthly",
+    "category": "Streaming",
+    "nextBillingDate": "2026-06-18"
+  },
+  {
+    "_id": "quxi2s1ammq8d37oe",
+    "createdAt": "2026-06-10T17:47:45.182Z",
+    "updatedAt": "2026-06-10T17:47:45.182Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "Gym Membership",
+    "cost": 50,
+    "billingCycle": "monthly",
+    "category": "Gym",
+    "nextBillingDate": "2026-06-25"
+  },
+  {
+    "_id": "1z36fwpebmq8d37rn",
+    "createdAt": "2026-06-10T17:47:45.299Z",
+    "updatedAt": "2026-06-10T17:47:45.299Z",
+    "userId": "e1l0w3q0pmq8d37dx",
+    "name": "ChatGPT Plus subscription",
+    "cost": 20,
+    "billingCycle": "monthly",
+    "category": "SaaS",
+    "nextBillingDate": "2026-07-02"
+  },
+  {
+    "_id": "bxbjtd0vhmq9e44ft",
+    "createdAt": "2026-06-11T11:04:13.433Z",
+    "updatedAt": "2026-06-11T11:04:13.433Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "Netflix Premium",
+    "cost": 15.99,
+    "billingCycle": "monthly",
+    "category": "Streaming",
+    "nextBillingDate": "2026-06-18"
+  },
+  {
+    "_id": "f5itifa2dmq9e44g7",
+    "createdAt": "2026-06-11T11:04:13.447Z",
+    "updatedAt": "2026-06-11T11:04:13.447Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "Gym Membership",
+    "cost": 50,
+    "billingCycle": "monthly",
+    "category": "Gym",
+    "nextBillingDate": "2026-06-25"
+  },
+  {
+    "_id": "07detpt9fmq9e44gm",
+    "createdAt": "2026-06-11T11:04:13.462Z",
+    "updatedAt": "2026-06-11T11:04:13.462Z",
+    "userId": "fu56pcflimq9e44ev",
+    "name": "ChatGPT Plus subscription",
+    "cost": 20,
+    "billingCycle": "monthly",
+    "category": "SaaS",
+    "nextBillingDate": "2026-07-02"
+  }
+]
